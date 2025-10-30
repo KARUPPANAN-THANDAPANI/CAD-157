@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  ai-radiologist-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
+    environment:
+      - ENVIRONMENT=production
